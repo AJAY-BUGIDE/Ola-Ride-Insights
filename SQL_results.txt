@@ -1,0 +1,42 @@
+Retrieve all successful bookings: 63,967 rows
+
+Average ride distance for each vehicle type: Vehicle_Type  Avg_Distance
+        Auto          6.24
+        Bike         15.53
+        Mini         15.51
+  Prime Plus         15.45
+   Prime SUV         15.27
+ Prime Sedan         15.76
+       eBike         15.58
+
+Total rides cancelled by customers:  Customer_Cancellations
+                  10499
+
+Top 5 customers by number of rides: Customer_ID  Total_Rides
+  CID954071            5
+  CID189965            4
+  CID199017            4
+  CID201733            4
+  CID263459            4
+
+Driver cancellations due to personal and car-related issues:  Driver_Cancellations
+                 6542
+
+Maximum and minimum driver ratings for Prime Sedan:  Max_Rating  Min_Rating
+        5.0         3.0
+
+All UPI rides: 25,881 rows
+
+Average customer rating per vehicle type: Vehicle_Type  Avg_Rating
+        Auto        4.00
+        Bike        3.99
+        Mini        4.00
+  Prime Plus        4.01
+   Prime SUV        4.00
+ Prime Sedan        4.00
+       eBike        3.99
+
+Total successful booking value:  Total_Revenue
+    35080467.0
+
+Incomplete rides and reasons: 3,926 rows
